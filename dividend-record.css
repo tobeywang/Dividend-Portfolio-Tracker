@@ -60,6 +60,14 @@ h1 {
     margin-bottom: 8px;
 }
 
+.card .summary-note {
+    display: inline-block;
+    margin-left: 4px;
+    color: #95a5a6;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
 .card .value {
     font-size: 26px;
     font-weight: bold;
@@ -70,17 +78,27 @@ h1 {
 .form-section {
     background: #fff;
     border-radius: 10px;
-    padding: 24px;
+    padding: 0;
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
     margin-bottom: 30px;
 }
 
-.form-section h2 {
-    margin-top: 0;
+.form-section > summary {
+    padding: 18px 24px;
     color: #2c3e50;
     font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form-section[open] {
+    padding: 24px;
+}
+
+.form-section[open] > summary {
+    margin-bottom: 16px;
+    padding: 0 0 10px;
     border-bottom: 2px solid #3498db;
-    padding-bottom: 10px;
 }
 
 .form-grid {
