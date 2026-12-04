@@ -443,6 +443,7 @@ function drawBackground() {
 
 function drawHeatmap() {
     const totals = getMonthlyTotals();
+    const averageMonthlyIncome = totals.reduce((sum, total) => sum + total, 0) / months.length;
     const maxTotal = Math.max(...totals, 1);
 
     const availableWidth =
@@ -463,6 +464,15 @@ function drawHeatmap() {
     ctx.fillText(
         "每月收息現金流",
         layout.left,
+        layout.heatmapTitleY
+    );
+
+    ctx.textAlign = "right";
+    ctx.fillStyle = "#15803d";
+    ctx.font = "700 16px Microsoft JhengHei";
+    ctx.fillText(
+        `平均每月收入 ${formatMoney(averageMonthlyIncome)} 元`,
+        layout.width - layout.right,
         layout.heatmapTitleY
     );
 
