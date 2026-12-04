@@ -23,7 +23,7 @@
   <!-- 統計卡片 -->
   <div class="summary-cards">
     <div class="card">
-      <div class="label">今年總配息（TWD）</div>
+      <div class="label">今年總配息（TWD）<span class="summary-note">除息日次月歸入</span></div>
       <div class="value" id="totalThisYear">\$0</div>
     </div>
     <div class="card">
@@ -41,8 +41,8 @@
   </div>
 
   <!-- 新增配息表單 -->
-  <div class="form-section">
-    <h2>➕ 新增配息紀錄</h2>
+  <details class="form-section">
+    <summary>新增配息紀錄</summary>
     <div class="form-grid">
       <div class="form-group">
         <label>股票代號 / 名稱 *</label>
@@ -105,7 +105,7 @@
       <button class="btn btn-success" onclick="generateDividendRecords()">依股利政策產生</button>
     
     </div>
-  </div>
+  </details>
 
   <!-- 篩選列 -->
   <div class="filter-bar">
