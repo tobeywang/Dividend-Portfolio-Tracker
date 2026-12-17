@@ -5,23 +5,23 @@ const DEFAULT_DATA = {
             "id": 1,
             "code": "0050",
             "name": "元大台灣50(國泰證+中信證)",
-            "cost": 540557,
-            "shares": 10100,
+            "cost": 549095,
+            "shares": 10200,
             "sharesBefore2026": 7795,
-            "estShares": 0,
+            "estShares": 800,
             "div": 1.6,
             "divs": [
                 1,
                 0.6
             ],
-            "price": 90.2,
+            "price": 86.5,
             "months": "1,7",
             "divDates": [
                 22,
                 21
             ],
             "saveBank": "中信",
-            "targetPrice": 88.89,
+            "targetPrice": 86.15,
             "targetYield": 2,
             "divClosePrice": [
                 0,
@@ -43,7 +43,7 @@ const DEFAULT_DATA = {
                 1.01,
                 1.25
             ],
-            "price": 29.78,
+            "price": 27.23,
             "months": "2,5,8,11",
             "divDates": [
                 26,
@@ -52,7 +52,7 @@ const DEFAULT_DATA = {
                 17
             ],
             "saveBank": "台新",
-            "targetPrice": 30.86,
+            "targetPrice": 27.47,
             "targetYield": 10,
             "divClosePrice": [
                 0,
@@ -69,29 +69,29 @@ const DEFAULT_DATA = {
             "shares": 1000,
             "sharesBefore2026": 1230,
             "estShares": 0,
-            "div": 4.43,
+            "div": 4.9,
             "divs": [
                 1.4,
                 1,
                 1.25,
-                0.78
+                1.25
             ],
-            "price": 60.8,
+            "price": 58.6,
             "months": "3,6,9,12",
             "divDates": [
                 21,
                 22,
                 21,
-                19
+                21
             ],
             "saveBank": "台灣",
-            "targetPrice": 56.79,
+            "targetPrice": 59.1,
             "targetYield": 8,
             "divClosePrice": [
                 0,
                 0,
                 65.1,
-                0
+                58.6
             ]
         },
         {
@@ -109,7 +109,7 @@ const DEFAULT_DATA = {
                 1.35,
                 1.72
             ],
-            "price": 47.41,
+            "price": 44.17,
             "months": "1,4,7,10",
             "divDates": [
                 22,
@@ -118,7 +118,7 @@ const DEFAULT_DATA = {
                 22
             ],
             "saveBank": "中信",
-            "targetPrice": 49.92,
+            "targetPrice": 44.52,
             "targetYield": 10,
             "divClosePrice": [
                 0,
@@ -131,18 +131,18 @@ const DEFAULT_DATA = {
             "id": 6,
             "code": "00919",
             "name": "群益台灣精選",
-            "cost": 201544,
-            "shares": 7900,
+            "cost": 204145,
+            "shares": 8000,
             "sharesBefore2026": 0,
-            "estShares": 100,
-            "div": 3.42,
+            "estShares": 0,
+            "div": 4.13,
             "divs": [
                 0.78,
                 1,
                 1.1,
-                0.54
+                1.25
             ],
-            "price": 29.15,
+            "price": 24.82,
             "months": "3,6,9,12",
             "divDates": [
                 18,
@@ -151,13 +151,13 @@ const DEFAULT_DATA = {
                 16
             ],
             "saveBank": "中信",
-            "targetPrice": 30.39,
+            "targetPrice": 25,
             "targetYield": 11,
             "divClosePrice": [
                 0,
                 0,
                 32.74,
-                0
+                24.82
             ]
         },
         {
@@ -172,7 +172,7 @@ const DEFAULT_DATA = {
             "divs": [
                 3.5
             ],
-            "price": 111,
+            "price": 90.8,
             "months": "6",
             "divDates": [
                 30
@@ -186,6 +186,22 @@ const DEFAULT_DATA = {
         }
     ],
     "transactions": [
+        {
+            "date": "2026-12-15",
+            "code": "00919",
+            "type": "Buy",
+            "shares": 100,
+            "price": 26,
+            "total": 2600
+        },
+        {
+            "date": "2026-11-20",
+            "code": "0050",
+            "type": "Buy",
+            "shares": 100,
+            "price": 85.35,
+            "total": 8535
+        },
         {
             "date": "2026-11-04",
             "code": "00919",
@@ -535,7 +551,7 @@ const DEFAULT_DATA = {
             "total": 10000
         }
     ],
-    "fundNewNav": 65.62,
+    "fundNewNav": 56.85,
     "shortTermTargetDate": "2032-12-31",
     "shortTerm": [
         {
@@ -544,7 +560,7 @@ const DEFAULT_DATA = {
             "date": "2026-04-29",
             "shares": 1000,
             "cost": 91.65,
-            "price": 90.2
+            "price": 86.5
         }
     ],
     "shortTerm_history": [
@@ -641,5 +657,11 @@ const DEFAULT_DATA = {
             "price": 678364,
             "div": 1.3464
         }
-    ]
+    ],
+    "singleStockRebalance": {
+        "buyPrices": {
+            "00919": 25.95
+        },
+        "startMonth": "2026-11"
+    }
 };
