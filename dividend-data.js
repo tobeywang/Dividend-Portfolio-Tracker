@@ -205,7 +205,7 @@ const DIVIDEND_DEFAULT_DATA = {
             "note": "依股利政策產生"
         },
         {
-            "id": "1794964136092-8o8htj2kiq4",
+            "id": "1797491178837-adw2u76xd2w",
             "stock": "00878 / 國泰永續高股息",
             "date": "2026-11-17",
             "bank": "台新銀行",
@@ -213,6 +213,18 @@ const DIVIDEND_DEFAULT_DATA = {
             "currency": "TWD",
             "perShare": "1.25",
             "shares": "18000",
+            "taxStatus": "-",
+            "note": "依股利政策產生"
+        },
+        {
+            "id": "1797491178837-sjwaye8mshe",
+            "stock": "00919 / 群益台灣精選",
+            "date": "2026-12-16",
+            "bank": "中信銀行",
+            "amount": 10000,
+            "currency": "TWD",
+            "perShare": "1.25",
+            "shares": "8000",
             "taxStatus": "-",
             "note": "依股利政策產生"
         }
